@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.env
+dashboard/node_modules/
+dashboard/dist/
+.DS_Store
